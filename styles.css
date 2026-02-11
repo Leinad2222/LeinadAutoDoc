@@ -1,0 +1,157 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* NAVBAR */
+header{
+    background:#062b3d;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+}
+
+.logo{
+    color:white;
+    font-size:30px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+/* HOVER MENU AZUL CLARO */
+nav a:hover{
+    color:#4fc3f7;
+}
+
+/* HERO */
+.hero img{
+    width:100%;
+    height:400px;
+    object-fit:cover;
+}
+
+/* INTRO */
+.intro{
+    background:#36b3a8;
+    padding:60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.left-buttons{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.titulo{
+    font-size:50px;
+    color:white;
+}
+
+.subtitulo{
+    font-size:22px;
+    margin:10px 0;
+}
+
+.descripcion{
+    margin:20px 0;
+    max-width:500px;
+}
+
+/* BOTONES */
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:25px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn-dark{
+    background:#1e5f5a;
+    color:white;
+}
+
+/* HOVER NEGRO */
+.btn-dark:hover,
+.btn-red:hover{
+    background:black;
+}
+
+.btn-red{
+    background:#e81c2e;
+    color:white;
+}
+
+/* SERVICIOS */
+.servicios{
+    padding:60px;
+}
+
+.servicios-content{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.imagen-servicio img{
+    width:400px;
+    border-radius:10px;
+}
+
+/* PLANES */
+.planes{
+    background:#e81c2e;
+    color:white;
+    text-align:center;
+    padding:60px;
+}
+
+.imagenes-planes{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin:40px 0;
+}
+
+.imagenes-planes img{
+    width:200px;
+    height:150px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.premium ul{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+    list-style:none;
+    margin-top:20px;
+}
+
+/* FOOTER */
+footer{
+    background:#062b3d;
+    color:white;
+    padding:50px;
+}
+
+.footer-content{
+    display:flex;
+    justify-content:space-between;
+}
